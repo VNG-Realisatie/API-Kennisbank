@@ -9,7 +9,6 @@ In deze repository staan afspraken, werkinstructies, tutorials, enz. voor de co-
 
 Beheerders van deze repo zijn:
 * robert.melskens@vng.nl
-* michiel.verhoef@vng.nl
 
 
 Je bent welkom hieraan bij te dragen!
